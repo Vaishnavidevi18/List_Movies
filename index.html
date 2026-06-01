@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movie List</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f4f6f9;
+        }
+
+        .container {
+            width: 90%;
+            margin: auto;
+            padding: 20px;
+        }
+
+        h1 {
+            text-align: center;
+            color: #222;
+            margin-bottom: 30px;
+        }
+
+        .movie-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .movie-card {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+            transition: 0.3s;
+        }
+
+        .movie-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .movie-card h3 {
+            margin-top: 0;
+            color: #333;
+        }
+
+        .tagline {
+            color: #666;
+            font-style: italic;
+        }
+
+        .rating {
+            margin-top: 10px;
+            font-weight: bold;
+            color: #007bff;
+        }
+
+        .btn-container {
+            text-align: center;
+            margin-top: 30px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 20px;
+            background: #007bff;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+
+        .btn:hover {
+            background: #0056b3;
+        }
+
+        @media (max-width: 768px) {
+            .movie-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Movie List</h1>
+
+        <div class="movie-grid">
+
+            <div class="movie-card">
+                <h3>Bigil</h3>
+                <p class="tagline">Women's Confidence with Sports</p>
+                <p class="rating"> 8.8 / 10</p>
+            </div>
+
+            <div class="movie-card">
+                <h3>Ponniyin Selvan</h3>
+                <p class="tagline">History of Chola Kingdom</p>
+                <p class="rating"> 9.5 / 10</p>
+            </div>
+
+            <div class="movie-card">
+                <h3>Maamannan</h3>
+                <p class="tagline">Importance of Equality</p>
+                <p class="rating"> 9.0 / 10</p>
+            </div>
+
+        </div>
+
+        <!-- Single Button -->
+        <div class="btn-container">
+            <a href="movie.html" class="btn">View Details</a>
+        </div>
+
+    </div>
+
+</body>
+
+</html>
